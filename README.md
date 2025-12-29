@@ -2,7 +2,7 @@
 
 SlyderNews is a premium, visual-first news aggregator built with **React** and **Vite**. It features a modern glassmorphism design, real-time search filtering, and a responsive layout that looks great on any device.
 
-![SlyderNews Preview](https://via.placeholder.com/800x400?text=SlyderNews+Preview)
+
 
 ## ✨ Features
 
