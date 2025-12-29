@@ -1,16 +1,67 @@
-# React + Vite
+# SlyderNews 📰
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+SlyderNews is a premium, visual-first news aggregator built with **React** and **Vite**. It features a modern glassmorphism design, real-time search filtering, and a responsive layout that looks great on any device.
 
-Currently, two official plugins are available:
+![SlyderNews Preview](https://via.placeholder.com/800x400?text=SlyderNews+Preview)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+-   **Premium Aesthetic**: Dark mode UI with glassmorphism blur effects and smooth transitions.
+-   **Header & Search**: Sticky header with an interactive search bar. Search by title, source, or author.
+-   **Hero Section**: Highlights trending stories with a rich background overlay.
+-   **Responsive Grid**: News cards adapt elegantly to mobile, tablet, and desktop screens.
+-   **Mock Data Engine**: Includes a robust mock data service for testing without an API key.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Getting Started
 
-## Expanding the ESLint configuration
+### Prerequisites
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+-   Node.js (v18 or higher)
+-   npm (v9 or higher)
+
+### Installation
+
+1.  Clone the repository:
+    ```bash
+    git clone https://github.com/Hardik0385/NewsForYou-SN-.git
+    ```
+2.  Navigate to the project folder:
+    ```bash
+    cd SlyderNews
+    ```
+3.  Install dependencies:
+    ```bash
+    npm install
+    ```
+
+### Running the App
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) in your browser.
+
+## 🔧 Configuration
+
+### Using Real Data (NewsAPI)
+
+By default, the app uses **Mock Data** to showcase the UI without needing an API key. To use real data:
+
+1.  Get a free API Key from [NewsAPI.org](https://newsapi.org).
+2.  Open `src/services/newsService.js`.
+3.  Set `USE_MOCK = false`.
+4.  Paste your key into `const API_KEY = 'YOUR_KEY_HERE'`.
+
+## 🛠️ Built With
+
+-   [React](https://reactjs.org/) - UI Library
+-   [Vite](https://vitejs.dev/) - Build Tool
+-   [Lucide React](https://lucide.dev/) - Icons
+-   [Vanilla CSS](https://developer.mozilla.org/en-US/docs/Web/CSS) - Styling (Variables, Flexbox, Grid)
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
